@@ -1,10 +1,10 @@
-name: NodeJS with Webpack
+name: Node.js Electron Build
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "README.md" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "README.md" ]
 
 jobs:
   build:
@@ -22,6 +22,7 @@ jobs:
       with:
         node-version: ${{ matrix.node-version }}
 
-    - name: Build
+    - name: Build Electron application
       run: |
         npm ci
+        npm run pack
