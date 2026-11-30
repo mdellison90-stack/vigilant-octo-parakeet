@@ -2,9 +2,9 @@ name: Node.js Electron Build
 
 on:
   push:
-    branches: [ "README.md" ]
+    branches: [ "main" ]
   pull_request:
-    branches: [ "README.md" ]
+    branches: [ "main" ]
 
 permissions:
   contents: read
